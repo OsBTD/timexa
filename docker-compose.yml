@@ -8,7 +8,7 @@ services:
       POSTGRES_PASSWORD: password 
       POSTGRES_DB: timexa_db     
     ports:
-      - '51213:5432' # Maps localhost:51213 -> Container:5432
+      - '5432:5432' # Maps localhost:51213 -> Container:5432
     volumes:
       - postgres_data:/var/lib/postgresql/data
 
